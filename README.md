@@ -51,8 +51,3 @@ This project, developed for the Oregon Quant Group, explores the predictive powe
 - Deploy a **real-time pipeline** for ongoing satellite data ingestion and trade signal generation.
 - Extend to **other commodities** sensitive to weather anomalies (e.g., natural gas, corn futures).
 
----
-
-## 📜 Citation
-
-Project by Chanisda von der Luehe (Spring 2025, Oregon Quant Group)
